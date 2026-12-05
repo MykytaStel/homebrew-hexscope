@@ -1,5 +1,5 @@
 # Written by scripts/homebrew-formula.mjs in MykytaStel/hexscope from the
-# checksums release v0.24.0 carries. Edit that script, not this file.
+# checksums release v0.25.0 carries. Edit that script, not this file.
 class Hexscope < Formula
   desc "See what a file gives away before you send it, and save a clean copy"
   homepage "https://hexscope.org"
@@ -7,23 +7,23 @@ class Hexscope < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/MykytaStel/hexscope/releases/download/v0.24.0/hexscope-0.24.0-aarch64-apple-darwin.tar.gz"
-      sha256 "6e8ee5fbcb6e22f598210590581058f75636bd35e34ebac2c0e1fb2da1613304"
+      url "https://github.com/MykytaStel/hexscope/releases/download/v0.25.0/hexscope-0.25.0-aarch64-apple-darwin.tar.gz"
+      sha256 "d2e0a40811cb11149bf7d43085dbef81a49d89c67ef9b8115b7cd496de689f46"
     end
     on_intel do
-      url "https://github.com/MykytaStel/hexscope/releases/download/v0.24.0/hexscope-0.24.0-x86_64-apple-darwin.tar.gz"
-      sha256 "f29767ac49563fb10adef935e74d6d1b92a528ab3a3ed2c2a30ca8517e5ed43a"
+      url "https://github.com/MykytaStel/hexscope/releases/download/v0.25.0/hexscope-0.25.0-x86_64-apple-darwin.tar.gz"
+      sha256 "3439163fe5e06a7464abef19beed8dff850a6b75b1bf356c095f37f1a1768ee1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/MykytaStel/hexscope/releases/download/v0.24.0/hexscope-0.24.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "4636672851fced5cb8afcff9bbf618340a45135d22541853f9249b743312f9a4"
+      url "https://github.com/MykytaStel/hexscope/releases/download/v0.25.0/hexscope-0.25.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "bfaa3592ec3a96540de461f54a718afda3178d9ff00c8e88017c036b96b0d6a0"
     end
     on_intel do
-      url "https://github.com/MykytaStel/hexscope/releases/download/v0.24.0/hexscope-0.24.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "c6d7d1e0822711b2cef5a5b8f5b8ecf3004d7f30b1396179a924bdd06c4b6df6"
+      url "https://github.com/MykytaStel/hexscope/releases/download/v0.25.0/hexscope-0.25.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "135f055aefffdfbfab8e154450f6bb5a9b83415d0de1d6d8c516dd8d2818573c"
     end
   end
 
